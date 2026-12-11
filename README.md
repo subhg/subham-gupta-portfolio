@@ -1,6 +1,8 @@
 # Subham Gupta — Developer Portfolio
 
-Portfolio website for **Subham Gupta** (Java Backend & Spring Boot Developer), built from his resume and GitHub profile (`https://github.com/subhg`).
+**Live Site:** https://subham-gupta-portfolio.vercel.app
+
+Portfolio website for **Subham Gupta** (Java Backend & Spring Boot Developer), built from his resume, GitHub profile (`https://github.com/subhg`), LinkedIn, and LeetCode.
 
 ## Tech Stack
 - React 18 + Vite
